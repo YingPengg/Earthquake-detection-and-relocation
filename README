@@ -1,2 +1,56 @@
-The pipline includes earthquake detection and the relocation of earthquakes.
-There are several algrithums for both detecton and relocation, like 
+This pipeline covers seismic waveform processing, earthquake detection, and earthquake location and relocation.
+
+The software packages used in this workflow were developed by other researchers, and the corresponding references are listed below.
+
+The workflow incorporates various algorithms and software packages for earthquake detection, phase picking, phase association, and earthquake location and relocation:
+*********
+1. Seismic signal detection and phase picking: 
+   ---PhaseNet
+   ---STA/LTA
+
+2. Phase association:
+   ---Rapid Earthquake Association and Location (REAL)
+   ---PyOcto
+   ---GaMMA
+
+3. Absolute earthquake location and velocity model inversion:
+   ---VELEST
+
+4. Relative earthquake relocation:
+   ---HypoDD (with FDTCC for waveform cross-correlation)
+   ---GrowClust
+
+5. Combined absolute and relative earthquake location(High-precision earthquake location):
+   ---NonLinLoc-SSST-Coherence
+*********
+
+This repository provides an introduction to each method, along with practical examples demonstrating how to use the corresponding software.
+
+Examples
+
+
+References
+# Seismic signal detection and phase picking: 
+1. Zhu W, Beroza G C. PhaseNet: A Deep-Neural-Network-Based Seismic Arrival Time Picking Method[J]. Geophysical Journal International, 2018.
+2. Allen R V. Automatic earthquake recognition and timing from single traces[J]. Bulletin of the Seismological Society of America, 1978, 68(5): 1521-1532.
+3. Baer M, Kradolfer U. An automatic phase picker for local and teleseismic events[J]. Bulletin of the Seismological Society of America, 1987, 77(4): 1437-1445.
+
+# Phase association:
+4. Zhang M, Ellsworth L W, Beroza C G. Rapid Earthquake Association and Location[J]. Seismological Research Letters, 2019, 90(6): 2276-2284.
+5. Münchmeyer J. PyOcto: A high-throughput seismic phase associator[J]. arXiv preprint arXiv: 2310.11157, 2023.
+6. Zhu W, McBrearty I W, Mousavi S M, et al. Earthquake phase association using a Bayesian Gaussian mixture model[J]. Journal of Geophysical Research: Solid Earth, 2022, 127(5): e2021JB023249.
+
+# Absolute earthquake location and velocity model inversion:
+7. Kissling E, Kradolfer U, Maurer H. Program VELEST user’s guide-Short Introduction[J]. Institute of Geophysics, ETH Zurich, 1995,22.
+
+# Relative earthquake relocation:
+8. Waldhauser F, Ellsworth W L. A double-difference earthquake location algorithm: Method and application to the northern Hayward fault, California[J]. Bulletin of the Seismological Society of America, 2000, 90(6): 1353-1368.
+9. Trugman D T, Shearer P M. GrowClust: A hierarchical clustering algorithm for relative earthquake relocation, with application to the Spanish Springs and Sheldon, Nevada, earthquake sequences[J]. Seismological Research Letters, 2017, 88(2A): 379-391.
+
+# Combined absolute and relative earthquake location(High-precision earthquake location):
+10. Lomax A, Savvaidis A. High‐Precision Earthquake Location Using Source‐Specific Station Terms and Inter‐Event Waveform Similarity[J]. Journal of Geophysical Research: Solid Earth, 2022, 127(1): e2021JB023190.
+11. Lomax A, Michelini A, Curtis A, et al. Earthquake location, direct, global-search methods[J]. Encyclopedia of complexity and systems science, 2009, 5: 2449-2473.
+
+
+#CONTACT ME#
+If you have any questions, please feel free to contact me at pengying_yy@163.com.
