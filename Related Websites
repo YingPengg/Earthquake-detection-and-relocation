@@ -1,0 +1,32 @@
+Some related websites are listed below:
+
+1. GMT (Generic Mapping Tools): A widely used tool for processing geospatial data, generating publication-quality maps and scientific figures, and accessing global topographic and bathymetric datasets.
+   ## Installation guide ##:   
+   https://docs.gmt-china.org/latest/install/
+2. PyGMT : GMT but provides a link with Python
+   https://www.pygmt.org/latest/install.html
+3. SAC: 
+   * SAC-Manual: 
+   1) https://ds.iris.edu/files/sac-manual/index.html
+   2) Chinese version: https://seisman.github.io/SAC_Docs_zh/ 
+4. Taup:
+   https://seismo-learn.org/software/taup/taup_time/ 
+5. Obspy:
+   https://docs.obspy.org/packages/autogen/
+6. LOC-FLOW by Miao Zhang
+   https://github.com/Dal-mzhang/LOC-FLOW/blob/main/src/software_download.py
+7. PhaseNet: 
+   https://github.com/AI4EPS/PhaseNet
+8. velocity model:
+   1) crust1.0:  https://igppweb.ucsd.edu/~gabi/crust1.html
+   2) USTClitho2.0:  https://github.com/ShouchengHan/USTClitho2.0
+9. NonLinLoc:
+   1) http://alomax.free.fr/nlloc/ nonlinloc
+   2) https://github.com/ut-beg-texnet/NonLinLoc# 
+   3) http://alomax.free.fr/nlloc/soft7.00/control.html#Vel2Grid
+   4) https://docs.obspy.org/packages/obspy.io.nlloc.html nonlinloc
+10. PyOcto:
+    1) https://github.com/yetinam/pyocto
+    2) https://pyocto.readthedocs.io/en/latest/
+11. GaMMA:
+    https://github.com/AI4EPS/GaMMA/
